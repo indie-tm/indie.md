@@ -3,6 +3,9 @@ name: "Gabriel Miron"
 avatar: "/avatars/gabriel-miron.png"
 role: "Software developer"
 tagline: "Developer building MQGrader, an AI grader for teachers"
+linkedin: "gabriel-adrian-miron-7183002b"
+sameAs:
+  - "https://www.linkedin.com/in/gabriel-adrian-miron-7183002b/"
 products:
   - name: "MQGrader"
     url: "https://mqgrader.ro"

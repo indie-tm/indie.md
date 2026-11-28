@@ -3,6 +3,9 @@ name: "Alex Găvruța"
 avatar: "/avatars/alex-gavruta.png"
 role: "Mobile app developer"
 tagline: "Mobile developer building HeiNuntași, wedding invitations with RSVP"
+linkedin: "alex-gavruta-864b0b122"
+sameAs:
+  - "https://www.linkedin.com/in/alex-gavruta-864b0b122/"
 products:
   - name: "HeiNuntași"
     url: "https://heinuntasi.com"
