@@ -1,5 +1,41 @@
 [
   {
+    "slug": "rebuild-the-feature-people-actually-used",
+    "category": "product",
+    "title": "Rebuild the feature people actually used",
+    "content": "The 2017 version of HeiNuntași tracked guests, tables, and the schedule, but at Alex's wedding and his friends' weddings the feature that mattered was a personal SMS with each guest's table number or the program of the day. When he rebuilt the product in 2024, scheduled messages became the core and the paid part. A first version used by real people tells you which feature carries the value, and it is often not the one you planned around. Before a rewrite, list what users actually touched, and build the new product around that.",
+    "journeySlug": "alex-heinuntasi",
+    "eventSlug": null,
+    "personSlug": "alex-gavruta"
+  },
+  {
+    "slug": "give-every-family-its-own-link",
+    "category": "product",
+    "title": "Give every family its own link",
+    "content": "HeiNuntași sends each guest family a personal link by SMS. The invitation greets them by name, every person answers for themselves, and the answer arrives already matched to the right row on the couple's list. A generic RSVP form leaves the couple guessing who a reply came from and calling people to check. When your users collect answers from a known list of people, give each person a link that already knows who they are. You remove the matching work and the follow-up calls in one step.",
+    "journeySlug": "alex-heinuntasi",
+    "eventSlug": null,
+    "personSlug": "alex-gavruta"
+  },
+  {
+    "slug": "pick-the-cheapest-model-that-passes-your-test",
+    "category": "product",
+    "title": "Pick the cheapest model that passes your test",
+    "content": "HeiNuntași's import reads guest lists from spreadsheets, PDFs, photos, links, pasted text, and handwriting. Alex tested several AI models on that job and chose one that was good enough and cheaper than the rest, not the strongest. A free product that calls a model during signup pays for each call before it earns anything. Build a small test set from real inputs, messy handwriting included, run every candidate on it, and pick the cheapest model that passes. Run the test again when prices change.",
+    "journeySlug": "alex-heinuntasi",
+    "eventSlug": null,
+    "personSlug": "alex-gavruta"
+  },
+  {
+    "slug": "give-away-the-invitation-sell-the-texts",
+    "category": "business",
+    "title": "Give away the invitation, sell the texts",
+    "content": "On HeiNuntași the digital invitation, the RSVP, and the seating plan are free, and the couple pays only for SMS packs, from 99 RON for 100 messages. Digital invitations are a crowded category where free is common, so the invitation works as the way in. Each text has a real cost to send, which makes the price easy to understand, and the packs never expire. Make the commodity part free, and charge for the piece that has a visible cost to you and a visible benefit to the buyer.",
+    "journeySlug": "alex-heinuntasi",
+    "eventSlug": null,
+    "personSlug": "alex-gavruta"
+  },
+  {
     "slug": "encode-the-counter-as-procedure-plus-scenario",
     "category": "product",
     "title": "Encode the counter as procedure plus scenario, not as a blog post",
@@ -421,6 +457,42 @@
     "journeySlug": "flavius-pace",
     "eventSlug": null,
     "personSlug": "flavius"
+  },
+  {
+    "slug": "build-for-the-problem-you-watch-at-home",
+    "category": "mindset",
+    "title": "Build for the problem you watch at home",
+    "content": "Gabi did not go looking for a market after his layoff. He looked at the stack of tests his wife, a math teacher, was grading, and built MQGrader for it. A problem you see every week comes with things a survey cannot give you: the real workflow, the exact moment it hurts, and a first user who will tell you the truth about your product. Before you scan the internet for ideas, look at the work the people closest to you complain about, then check how many others do the same work the same way.",
+    "journeySlug": "gabriel-mqgrader",
+    "eventSlug": null,
+    "personSlug": "gabriel-miron"
+  },
+  {
+    "slug": "make-the-model-flag-its-own-doubts",
+    "category": "product",
+    "title": "Make the model flag its own doubts",
+    "content": "MQGrader grades every answer with one of five confidence levels and sends only the uncertain ones back to the teacher, marked on the photo of the paper next to the reason. A teacher will not trust a grader that is wrong with a straight face, and checking every paper again saves nothing. A confidence signal turns the model into a first pass and the human into the reviewer of the hard cases. If your product puts AI in front of a professional, design the doubt into the output, and let the expert spend their time only where the model is unsure.",
+    "journeySlug": "gabriel-mqgrader",
+    "eventSlug": null,
+    "personSlug": "gabriel-miron"
+  },
+  {
+    "slug": "sell-the-whole-flow-not-the-grading-step",
+    "category": "business",
+    "title": "Sell the whole flow, not the grading step",
+    "content": "International products already grade tests with AI, and the room at Indie TM #21 asked Gabi what MQGrader has that they lack. His answer is the full path: the test and its barem go in, students photograph their papers without accounts, the teacher reviews only the doubtful answers, and every student and parent gets feedback on a link. A single AI step is easy to copy and easy to compare on price. A whole workflow, fitted to how one country's teachers work, is harder to replace. Describe your product as the job it finishes, not the model call in the middle.",
+    "journeySlug": "gabriel-mqgrader",
+    "eventSlug": null,
+    "personSlug": "gabriel-miron"
+  },
+  {
+    "slug": "design-childrens-data-privacy-first",
+    "category": "product",
+    "title": "Design the privacy of children's data first",
+    "content": "MQGrader processes test papers written by children, many of them under 16, and that was the hardest question Gabi heard at Indie TM #21. Consent from every parent has to be collected and kept for every child. Papers that carry an anonymous code instead of a name remove most of the risk before it starts. A school will ask how its students' data is handled before it asks about features. If your product touches the data of minors, decide what it never needs to know, and build that into the first version.",
+    "journeySlug": "gabriel-mqgrader",
+    "eventSlug": null,
+    "personSlug": "gabriel-miron"
   },
   {
     "slug": "win-a-focused-lane",
@@ -1816,6 +1888,87 @@
     "journeySlug": null,
     "eventSlug": "indie-tm-20-timisoara-november-2026",
     "personSlug": "leonardo-chisciuc"
+  },
+  {
+    "slug": "sell-the-tool-your-own-setup-needed",
+    "category": "product",
+    "title": "Sell the tool your own setup needed",
+    "content": "Mircea runs several products with AI agents doing part of the work, and the support mail arriving across many agents and products became hard to follow. He built an email tool for agents to fix it, then opened a waitlist. Builders who automate their own business keep running into gaps nobody has filled yet, because the setup itself is new. When you build a fix for your own workflow, you already have one real user and a demo. Ask whether the people who run the same setup would pay for it, and put up the waitlist before you polish anything.",
+    "journeySlug": null,
+    "eventSlug": "indie-tm-21-timisoara-november-2026",
+    "personSlug": "mircea"
+  },
+  {
+    "slug": "price-the-paper-not-the-teacher",
+    "category": "business",
+    "title": "Price the paper, not the teacher",
+    "content": "Gabi's first estimate for MQGrader was about 50 RON per month per teacher, picked to cover part of the cloud and API bill. The room at Indie TM #21 pointed at the teacher with hundreds of students and repeated tests: on a flat price, the heaviest users cost the most and pay the same. When every unit of work calls a paid model, start from the cost of one unit, here one graded paper. Then price against what the customer saves, hours of grading, and check that your busiest customer still leaves you a margin.",
+    "journeySlug": null,
+    "eventSlug": "indie-tm-21-timisoara-november-2026",
+    "personSlug": "gabriel-miron"
+  },
+  {
+    "slug": "ask-the-pilot-users-to-pay",
+    "category": "business",
+    "title": "Ask the pilot users to pay",
+    "content": "MQGrader had a few teachers trying it for free, and the advice from the room at Indie TM #21 was to test whether teachers will pay, not only whether they like it. Interest costs nothing to give. A teacher who says the app is useful has told you nothing about their budget. Before the free pilot turns into a habit, put a price in front of the same people, even a small one. The answer tells you whether you have a business or a favor.",
+    "journeySlug": null,
+    "eventSlug": "indie-tm-21-timisoara-november-2026",
+    "personSlug": "gabriel-miron"
+  },
+  {
+    "slug": "lead-with-the-weekend-not-the-ai",
+    "category": "distribution",
+    "title": "Lead with the weekend, not the AI",
+    "content": "At Indie TM #21 the room named teachers' distrust of digital tools, and of the word AI, as the biggest barrier for MQGrader. Its homepage already shows the way around it: the headline is \"Weekendul tău, fără teancul de lucrări\", your weekend without the stack of papers, and artificial intelligence only shows up in the second sentence. A buyer who is wary of the technology still wants the outcome. Put the hours they get back in the headline, say clearly that a person makes the final call, and let the model be a detail of how it works.",
+    "journeySlug": null,
+    "eventSlug": "indie-tm-21-timisoara-november-2026",
+    "personSlug": "gabriel-miron"
+  },
+  {
+    "slug": "replace-the-students-name-with-a-code",
+    "category": "product",
+    "title": "Replace the student's name with a code",
+    "content": "MQGrader processes test papers written by children, many of them under 16, and that was the hardest question in the room at Indie TM #21. There were two routes: explicit consent from every parent, or papers that never carry a name, with each student known only by an anonymous code. Consent has to be collected and kept for every child. A code removes most of the risk from the start. If your product touches the data of minors, decide what it does not need to know before you decide what it does, because a school will ask about that before it asks about features.",
+    "journeySlug": null,
+    "eventSlug": "indie-tm-21-timisoara-november-2026",
+    "personSlug": "gabriel-miron"
+  },
+  {
+    "slug": "publish-before-the-season-starts",
+    "category": "seo",
+    "title": "Publish before the season starts",
+    "content": "Couples plan weddings on a calendar, and Alex expects demand for HeiNuntași to rise at the start of the year. Search pages need months to rank, so the pages that should catch January's searches have to be live in the autumn, and HeiNuntași's blog has been publishing wedding guides since September. If your market has a season, count backwards from it: content and SEO first, then the polish. Be visible on the day people start looking, not on the day you finish building.",
+    "journeySlug": null,
+    "eventSlug": "indie-tm-21-timisoara-november-2026",
+    "personSlug": "alex-gavruta"
+  },
+  {
+    "slug": "post-about-the-guests-question",
+    "category": "distribution",
+    "title": "Post about the guest's question, not your product",
+    "content": "Alex's Instagram and YouTube posts about how HeiNuntași works drew little attention. The content about how much money to give at a wedding drew the most, likely because the site has a gift calculator behind it. Nobody follows an account to watch a product demo. Everyone invited to a wedding wonders what to put in the envelope. Find the question your audience already asks each other, build a small free tool that answers it, and let your posts point at the tool.",
+    "journeySlug": null,
+    "eventSlug": "indie-tm-21-timisoara-november-2026",
+    "personSlug": "alex-gavruta"
+  },
+  {
+    "slug": "send-the-click-to-the-tool",
+    "category": "distribution",
+    "title": "Send the click to the tool, not the homepage",
+    "content": "When Alex's wedding gift content started to draw attention, the link in his Instagram bio still went to the HeiNuntași homepage. Someone who watched a video about gift amounts and taps the link wants the calculator, not a pitch for digital invitations, and the homepage makes them look for it. Point the link at the exact page the content promised, give each channel its own tracked link, and you will know which post brought which signup.",
+    "journeySlug": null,
+    "eventSlug": "indie-tm-21-timisoara-november-2026",
+    "personSlug": "alex-gavruta"
+  },
+  {
+    "slug": "reach-couples-through-their-vendors",
+    "category": "distribution",
+    "title": "Reach couples through the vendors they already hired",
+    "content": "HeiNuntași has no users yet, in a crowded category, and the room at Indie TM #21 pointed Alex at the people a couple meets before they ever search for an invitation app: venues, wedding planners, photographers, musicians, caterers, and dress shops. Each of them works with many couples every season. A planner can put the app in a package, a venue can hand out the link, and in return the vendors get seen by the couples. Wedding fairs gather brides and vendors in one place, so test the pitch there first. When your buyer shows up for a few months and then disappears, borrow the reach of the people they hire.",
+    "journeySlug": null,
+    "eventSlug": "indie-tm-21-timisoara-november-2026",
+    "personSlug": "alex-gavruta"
   },
   {
     "slug": "video-content-face-in-corner",

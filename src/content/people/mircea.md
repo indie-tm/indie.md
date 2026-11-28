@@ -26,5 +26,5 @@ products:
     url: "https://microsaas.directory"
   - name: "Renzi"
     url: "https://renzi.ro"
-bio: "Developer with 25+ years of software engineering experience who turned client-work expertise into micro-SaaS products. Built SingleFax (no-signup online fax service) and Blahphone (browser-based international calling). At Indie TM #16 he walked SingleFax into HIPAA Secure, email and WhatsApp pipes, and a roast about keeping the $0.99 action visible. Believes the best products solve one problem extremely well."
+bio: "Developer with 25+ years of software engineering experience who turned client-work expertise into micro-SaaS products. Built SingleFax (no-signup online fax service) and Blahphone (browser-based international calling). At Indie TM #16 he walked SingleFax into HIPAA Secure, email and WhatsApp pipes, and a roast about keeping the $0.99 action visible. At Indie TM #21 SingleFax became the meetup's first sponsor, and he showed the second version of MicroSaaS Directory, where a product submitted through MCP is analyzed and listed on its own. Believes the best products solve one problem extremely well."
 ---
